@@ -13,7 +13,7 @@ graph.facebook.com
 graph.instagram.com
 i.instagram.com
 widgets.pinterest.com
-vk.com/rtrg
+vk.com
 xp.apple.com
 ngfts.lge.com
 settings-win.data.microsoft.com
